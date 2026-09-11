@@ -1,0 +1,1 @@
+Part of the [agentic-template](https://github.com/noetl/agentic-template) wiki — reference pages mirror the repo; tutorial pages are a living curriculum. The repo is always the source of truth for actual rule/skill behavior.
